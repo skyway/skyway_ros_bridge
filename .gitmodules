@@ -1,0 +1,3 @@
+[submodule "src/skyway_ros_bridge/deps/linux-sdk"]
+	path = src/skyway_ros_bridge/deps/linux-sdk
+	url = https://github.com/skyway/linux-sdk.git
