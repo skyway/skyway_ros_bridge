@@ -1,0 +1,40 @@
+# 認証に利用するSkyWayAuthToken
+string skyway_auth_token
+
+# 開発環境で簡単にSkyWayAuthTokenを生成するために利用するSkyWayのAppID
+string skyway_app_id
+
+# 開発環境で簡単にSkyWayAuthTokenを生成するために利用するSkyWayのSecretKey
+string skyway_secret_key
+
+# RTP入力映像を有効化するか
+bool rtp_input_video_enabled
+
+# RTP入力時の映像コーデック ("H264", "VP8")
+string rtp_input_video_codec
+
+# 参加または作成するRoomの名前
+string room_name
+
+# Roomに設定するメタデータ
+string room_metadata
+
+# 参加するMemberの名前
+string member_name
+
+# 参加するMemberに設定するメタデータ
+string member_metadata
+
+---
+
+# リクエストが成功したかどうか
+bool success
+
+# リクエスト失敗時のエラーメッセージ
+string error_message
+
+# 参加後のRoom情報
+Room room
+
+# 参加したMember情報
+Member member

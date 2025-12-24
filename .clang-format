@@ -1,0 +1,12 @@
+BasedOnStyle: Google
+IncludeBlocks: Preserve
+IndentWidth: 4
+Language: Cpp
+Standard: c++17
+AccessModifierOffset: -4
+AlignConsecutiveAssignments: true
+AlignAfterOpenBracket: Align
+BinPackArguments: false
+BinPackParameters: false
+ColumnLimit: 100
+InsertNewlineAtEOF: true

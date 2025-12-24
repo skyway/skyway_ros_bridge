@@ -1,0 +1,10 @@
+---
+
+# リクエストが成功したかどうか
+bool success
+
+# リクエスト失敗時のエラーメッセージ
+string error_message
+
+# 参加中のRoom情報
+Room room

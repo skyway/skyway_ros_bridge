@@ -1,0 +1,13 @@
+services:
+  ros:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # args:
+      #   UID: "${UID}"
+      #   GID: "${GID}"
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./:/workspace
+    command: bash
