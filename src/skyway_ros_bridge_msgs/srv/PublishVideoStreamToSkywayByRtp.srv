@@ -1,0 +1,25 @@
+# RTPパケットを受け付けるUDPサーバのIPv4アドレス
+string recv_rtp_ipv4
+
+# RTPパケットを受け付けるUDPサーバのPort番号
+uint16 recv_rtp_port
+
+# RTCPパケット送信先のIPv4アドレス　(空文字の場合はRTCP送信を行わない)
+string send_rtcp_ipv4
+
+# RTCPパケット送信先のPort番号 (0の場合はRTCP送信を行わない)
+uint16 send_rtcp_port
+
+# Publicationに設定するメタデータ
+string metadata
+
+---
+
+# リクエストが成功したかどうか
+bool success
+
+# リクエスト失敗時のエラーメッセージ
+string error_message
+
+# 作成されたPublicationのID
+string publication_id
