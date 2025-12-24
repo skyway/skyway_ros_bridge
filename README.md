@@ -44,8 +44,7 @@
 
 公式サイトにてチュートリアルを公開しています。
 
-https://skyway.ntt.com/ja/cookbook/linux-sdk/ros-integration/
-
+https://skyway.ntt.com/ja/docs/cookbook/linux-sdk/ros-integration/
 
 ## ROSサービス
 
